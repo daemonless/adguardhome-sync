@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T16:12:23Z",
+  "generated": "2026-12-02T11:04:27Z",
   "image": "adguardhome-sync",
   "tags": {
     "latest": {
-      "app_version": "v0.10.1",
+      "app_version": "v0.10.2",
       "arch": "amd64",
-      "generated": "2026-12-01T16:11:37Z",
+      "generated": "2026-12-02T11:03:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -299,7 +299,7 @@
           {
             "name": "github.com/bakito/adguardhome-sync",
             "purl": "",
-            "version": "v0.10.1"
+            "version": "v0.10.2"
           },
           {
             "name": "github.com/beorn7/perks",
@@ -389,7 +389,7 @@
           {
             "name": "github.com/oapi-codegen/runtime",
             "purl": "",
-            "version": "v1.8.0"
+            "version": "v1.9.0"
           },
           {
             "name": "github.com/pelletier/go-toml/v2",
@@ -474,7 +474,7 @@
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.42.0"
+            "version": "v0.43.0"
           },
           {
             "name": "golang.org/x/net",
