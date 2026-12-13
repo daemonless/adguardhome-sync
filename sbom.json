@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T11:04:27Z",
+  "generated": "2026-12-13T19:42:55Z",
   "image": "adguardhome-sync",
   "tags": {
     "latest": {
-      "app_version": "v0.10.2",
+      "app_version": "v0.10.3",
       "arch": "amd64",
-      "generated": "2026-12-02T11:03:58Z",
+      "generated": "2026-12-13T19:42:28Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -266,14 +266,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -299,7 +299,7 @@
           {
             "name": "github.com/bakito/adguardhome-sync",
             "purl": "",
-            "version": "v0.10.2"
+            "version": "v0.10.3"
           },
           {
             "name": "github.com/beorn7/perks",
@@ -389,7 +389,7 @@
           {
             "name": "github.com/oapi-codegen/runtime",
             "purl": "",
-            "version": "v1.9.0"
+            "version": "v1.9.1"
           },
           {
             "name": "github.com/pelletier/go-toml/v2",
@@ -469,17 +469,17 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.60.0"
           },
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.62.0"
+            "version": "v0.64.0"
           },
           {
             "name": "golang.org/x/sys",
@@ -504,7 +504,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
