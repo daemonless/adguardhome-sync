@@ -3,7 +3,7 @@ name: adguardhome-sync
 x-daemonless:
   title: "AdGuardHome Sync"
   icon: ":simple-adguard:"
-  category: "Network"
+  category: "Networking"
   description: "Sync AdGuardHome configuration to replica instances."
   upstream_url: "https://github.com/bakito/adguardhome-sync"
   web_url: "https://github.com/bakito/adguardhome-sync"
