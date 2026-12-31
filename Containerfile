@@ -7,7 +7,7 @@
 # AdGuardHome Sync - Configuration Sync Tool
 # Multi-stage build
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
 
 # Install build dependencies
@@ -17,8 +17,9 @@ RUN pkg update && pkg install -y go127 git ca_root_nss && \
 ARG UPSTREAM_URL="https://api.github.com/repos/bakito/adguardhome-sync/releases/latest"
 
 # Build from source
-RUN mkdir -p /app && \
-    VERSION=$(fetch -qo - "${UPSTREAM_URL}" | jq -r '.tag_name') && \
+RUN --mount=type=secret,id=github_token \
+    mkdir -p /app && \
+    VERSION=$(daemonless fetch --jq '.tag_name' "${UPSTREAM_URL}") && \
     echo "Building AdGuardHome Sync ${VERSION}" && \
     git clone --depth 1 --branch "${VERSION}" https://github.com/bakito/adguardhome-sync.git /tmp/src && \
     cd /tmp/src && \
@@ -45,7 +46,7 @@ LABEL org.opencontainers.image.title="AdGuardHome Sync" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Network" \
+      io.daemonless.category="Networking" \
       io.daemonless.port="8080" \
       io.daemonless.volumes="/config" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
